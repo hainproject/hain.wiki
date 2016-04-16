@@ -1,3 +1,8 @@
-Welcome to the hain wiki!
+This is hain wiki
 
-Roadmap
+## In-progress
+* Show most recent used files
+
+## TODO
+* Optimize Memory Performance by using Webpack
+* Change UI Library to Semantic UI from Material-UI (for Customization)
