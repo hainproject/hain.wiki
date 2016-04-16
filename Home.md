@@ -7,3 +7,5 @@ This is hain wiki
 * Optimize Memory Performance by using Webpack
 * Change UI Library to Semantic UI from Material-UI (for Customization)
 * Add Unit Test (or Acceptance Test)
+* Make homepage
+* Make Chocolatey package automatically
