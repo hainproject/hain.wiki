@@ -9,3 +9,4 @@ This is hain wiki
 * Add Unit Test (or Acceptance Test)
 * Make homepage
 * Make Chocolatey package automatically
+* Add Spinner in Preferences Window [#89](https://github.com/appetizermonster/hain/issues/89)
