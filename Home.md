@@ -1,8 +1,6 @@
 This is hain wiki
 
 ## In-progress
-* Make Chocolatey package automatically
-* Add Spinner in Preferences Window [#89](https://github.com/appetizermonster/hain/issues/89)
 * Optimize Memory Performance by using Webpack
 
 ## TODO
@@ -13,3 +11,5 @@ This is hain wiki
 
 ## Done
 * Show most recent used files
+* Make Chocolatey package automatically
+* Add Spinner in Preferences Window [#89](https://github.com/appetizermonster/hain/issues/89)
