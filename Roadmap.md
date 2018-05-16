@@ -12,3 +12,6 @@
 - New Plugin Structure
 - Optimize String Matching Algorithm
 - Make Plugin Development Happy
+
+## Daily Tasks
+- Fix bugs and glitches
