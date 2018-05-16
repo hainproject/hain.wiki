@@ -3,6 +3,8 @@
 ## In Progress
 - TypeScript
 - Code Refactoring
+  - React components
+  - Precise error handling
 
 ## Dream
 - Theme Support
