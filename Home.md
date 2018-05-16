@@ -2,6 +2,7 @@
 
 ## In Progress
 - TypeScript
+- Upgrade Dependencies
 - Code Refactoring
   - React components
   - Precise error handling
